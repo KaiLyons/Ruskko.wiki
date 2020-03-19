@@ -34,4 +34,7 @@ Ruskko files are created in a `.rsko` file. Ruskko files are structured almost t
     <p>This page was made using the <a href="https://github.com/KaiLyons/Ruskko">Ruskko HTML Framework</a>!</p>
 </body>
 ```
-Notice that there is no HTML tags, those are done automatically in the file creation process of Ruskko. How to run this file properly can be found on the [README.md file](https://github.com/KaiLyons/Ruskko/blob/master/README.md)
+Notice that there is no HTML tags, those are done automatically in the file creation process of Ruskko.
+
+## Using-Ruskko
+How to run this file properly can be found on the [README.md file](https://github.com/KaiLyons/Ruskko/blob/master/README.md)
