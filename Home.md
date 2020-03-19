@@ -3,12 +3,12 @@ This is Ruskko, an HTML5 framework trying to make HTML easy, and smarter. To use
 
 [Syntax](#syntax) | [File Structure](#file-structure) | [Using Ruskko](#using-ruskko)
 
-Some other basic information before you start: \
+Some other basic information before you start:
 - Dependencies
   - Python 3.7.5 or higher
   - (Optional but Recommended): A web browser
 - Known Issues:
-  - A glitch where both the rename commands create both a page with that title chosen and index.html are created
+  - None At This time
 - Contributing
   - Issues:
     - To submit an issue, please use the proper [labels[(https://github.com/KaiLyons/Ruskko/labels) to keep things in an easy-to-work-with situation
