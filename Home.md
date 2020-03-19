@@ -40,11 +40,12 @@ Notice that there is no HTML tags, those are done automatically in the file crea
 How to run this file properly can be found on the [README.md file](https://github.com/KaiLyons/Ruskko/blob/master/README.md)
 
 ## How-Versioning-Works
-split up as such: \
+split up as such:
+
 `(early/full).(featureset_ver).(bug_fix_ver)`
 
-So version `2.4.1` is: `Full Release 2, Feature Set 4, Bug Fix 1` \ 
-and version `0.2.0` is: `Early Release, Feature Set 2, No Bug Fixes`.
+So version `2.4.1` is: `Full Release 2, Feature Set 4, Bug Fix 1` and version `0.2.0` is: `Early Release, Feature Set 2, No Bug Fixes`.
 
-For a beta of a release, it will be in RTC. So `RTC3.5.2` is `Build for 3, Feature Set 5, Bug Fix 2`. \
+For a beta of a release, it will be in RTC. So `RTC3.5.2` is `Build for 3, Feature Set 5, Bug Fix 2`. 
+
 RTC releases ALWAYS will lead to their respective early/full release. So `RTC3.9.1` if complete will be `3.0.0`.
